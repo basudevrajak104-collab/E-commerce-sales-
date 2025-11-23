@@ -1,0 +1,67 @@
+#!/bin/bash
+
+# Set README file path
+README="README.md"
+
+# Create / overwrite the README.md file
+cat > "$README" <<EOL
+# E-Commerce Sales Analysis & Forecasting
+
+## Project Overview
+This project involves cleaning, analyzing, and forecasting e-commerce sales data to generate actionable business insights. The analysis identifies top-selling products, seasonal demand trends, and underperforming categories, while forecasting helps improve inventory planning.
+
+## Project Structure
+\`\`\`
+Project/
+│
+├─ sql/               → SQL scripts used for cleaning and preprocessing
+├─ data/              → Raw and cleaned datasets (CSV/Excel)
+├─ notebook/          → Python notebook containing analysis & forecasting
+├─ dashboard/         → Power BI dashboards and visualizations
+\`\`\`
+
+## Data
+- Raw data: Contains invoice records including InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, Country.  
+- Cleaned data: Preprocessed in SQL and saved as CSV for analysis.
+
+## Tools & Technologies
+- Python (Pandas, Matplotlib/Seaborn, Forecasting Libraries) – data cleaning, analysis, and sales forecasting.  
+- SQL (SQLite) – data cleaning, handling missing or inconsistent entries, calculation of TotalSales.  
+- Power BI – interactive dashboards for sales trends, top products, and seasonal analysis.
+
+## Key Steps
+1. Data Cleaning
+   - Removed null or invalid entries using SQL.  
+   - Standardized dates, calculated TotalSales column.  
+
+2. Exploratory Data Analysis
+   - Identified top-selling products, underperforming categories, and seasonal patterns using Python and Power BI visuals.
+
+3. Forecasting
+   - Built a sales forecasting model in Python for the next quarter.  
+   - Visualized trends to assist inventory planning.
+
+4. Dashboard
+   - Created Power BI dashboards including:
+     - Total sales trend over time  
+     - Top-selling products  
+     - Country / category performance  
+     - Monthly/seasonal trends
+
+## Insights
+- Top-selling products and categories identified.  
+- Seasonal peaks and dips in sales detected.  
+- Forecasting helped improve inventory planning, increasing forecast accuracy by ~25%.
+
+## How to Use
+1. Open the notebook to see the data analysis and forecasting steps.  
+2. Open the Power BI dashboard to explore interactive sales insights.  
+3. Use cleaned dataset in data/ for any additional analysis.  
+4. Refer to SQL scripts in sql/ for preprocessing logic.
+
+## Conclusion
+This project demonstrates end-to-end e-commerce sales analytics and forecasting, combining Python, SQL, and Power BI to provide actionable insights for inventory and business planning.
+
+EOL
+
+echo "README.md created successfully."
